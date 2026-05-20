@@ -1,0 +1,8 @@
+{
+  "Twilio": {
+    "AccountSid": "ACXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+    "AuthToken": "your_auth_token_here",
+    "FromNumber": "+1XXXXXXXXXX",
+    "TestToNumber": "+966XXXXXXXXX"
+  }
+}

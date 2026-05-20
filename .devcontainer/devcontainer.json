@@ -1,0 +1,16 @@
+{
+  "name": "Appointment Reminder (.NET 8)",
+  "image": "mcr.microsoft.com/dotnet/sdk:8.0",
+  "features": {},
+  "postCreateCommand": "cd AppointmentReminder && dotnet restore",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-dotnettools.csharp",
+        "ms-dotnettools.csdevkit"
+      ]
+    }
+  },
+  "forwardPorts": [],
+  "remoteUser": "root"
+}
